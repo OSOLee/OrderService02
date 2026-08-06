@@ -29,3 +29,6 @@ jobs:
       with:
         name: springboot-jar
         path: target/*.jar
+
+    - name: 도커 이미지 빌드 & 도커 허브 업로드(push)
+      run: docker build -t ${{ secrets.DOCKER_USERNAME }}/order-service02:latest .
